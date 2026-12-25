@@ -37,12 +37,13 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 24px;
+  background: #FFFFFF;
 }
 
 body {
   margin: 0;
-  padding: 28px 28px 28px;
-  background: #EDF1F5;
+  padding: 0;
+  background: #FFFFFF;
   color: var(--ink);
   font-family: 'DM Sans', Arial, sans-serif;
   font-size: 16px;
@@ -73,7 +74,7 @@ a:focus-visible {
 }
 
 .sheet {
-  background: var(--paper);
+  background: #FFFFFF;
   max-width: 1280px;
   margin: 0 auto;
 }
@@ -567,7 +568,7 @@ h2 {
 @media (max-width: 700px) {
 
   body {
-    padding: 12px;
+    padding: 0;
   }
 
   .wrap {
@@ -616,7 +617,7 @@ h2 {
 @media (max-width: 345px) {
 
   body {
-    padding: 8px;
+    padding: 0;
   }
 
   .wrap {
